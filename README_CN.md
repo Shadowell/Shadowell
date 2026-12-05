@@ -9,7 +9,8 @@
   <a href="https://platform.worldquantbrain.com/profile/public/FJ90804"><img src="https://img.shields.io/badge/WorldQuant_Challenge-Gold_Level_🥇-D4AF37?style=flat-square" alt="WorldQuant Challenge Gold Level"/></a>
   <a href="https://platform.worldquantbrain.com/profile/public/FJ90804"><img src="https://img.shields.io/badge/WorldQuant_BRAIN-FJ90804-002D62?style=flat-square" alt="WorldQuant BRAIN"/></a>
   <a href="https://huggingface.co/Shadowell"><img src="https://img.shields.io/badge/HuggingFace-Shadowell-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="HuggingFace"/></a>
-  <a href="https://www.kaggle.com/shadowell888"><img src="https://img.shields.io/badge/Kaggle-shadowell888-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
+  <a href="https://www.kaggle.com/shadowell888"><img src="https://img.shields.io/badge/Kaggle-Competitions_Expert-7B61FF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle Competitions Expert"/></a>
+  <a href="https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2/leaderboard"><img src="https://img.shields.io/badge/ARC--AGI--2-Bronze%20Medal%20%7C%20Top%205.0%25-CD7F32?style=flat-square&logo=kaggle&logoColor=white" alt="ARC Prize 2026 ARC-AGI-2 Bronze Medal"/></a>
   <a href="https://www.kaggle.com/competitions/rsna-knee-abnormality-detection/leaderboard"><img src="https://img.shields.io/badge/RSNA%20Knee-Bronze%20Medal%20%7C%20Top%208.9%25-CD7F32?style=flat-square&logo=kaggle&logoColor=white" alt="RSNA Knee Abnormality Detection Bronze Medal"/></a>
 </p>
 
@@ -48,7 +49,8 @@
 
 <p>
   <img src="https://img.shields.io/badge/WorldQuant_Challenge-Gold_Level_🥇-D4AF37?style=flat-square" alt="WorldQuant Challenge Gold Level"/>
-  <img src="https://img.shields.io/badge/Kaggle_Competitions-1_Bronze_🥉-CD7F32?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle Bronze"/>
+  <a href="https://www.kaggle.com/shadowell888"><img src="https://img.shields.io/badge/Kaggle-Competitions_Expert-7B61FF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle Competitions Expert"/></a>
+  <img src="https://img.shields.io/badge/Kaggle_Competitions-2_Bronze_🥉-CD7F32?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle Bronze"/>
 </p>
 
 - 🥇 **[WorldQuant Challenge®](https://platform.worldquantbrain.com/profile/public/FJ90804)** — **金牌荣誉 (Gold Level)**（积分突破 10,000+ 分）
@@ -57,6 +59,15 @@
   - 获得由 WorldQuant 首席战略官（CSO）Nitish Maini 签署并授予的成就证书（Certificate of Accomplishment）。
   <br/>
   <img src="./assets/worldquant-challenge-gold-level.png" alt="WorldQuant Challenge 金牌证书" width="600" />
+
+- 🟣 **[Kaggle Competitions Expert（竞赛专家）](https://www.kaggle.com/shadowell888)**（`shadowell888` · **2 枚竞赛铜牌**）
+  - 加入 Kaggle 仅 4 个月即跨领域斩获 **2 枚竞赛铜牌**（ARC-AGI-2 通用抽象推理 + 3D 医学影像多模态检测），成功晋升 **Kaggle Competitions Expert**。
+
+- 🥉 **[ARC Prize 2026 - ARC-AGI-2 (Kaggle)](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2)** — **Kaggle 铜牌 (Bronze Medal)**（最终排名 **178** / 3,543，前 **5.02%**）
+  - 面向通用流体智能与抽象推理能力的 ARC Prize 2026 核心基准竞赛（ARC-AGI-2）；
+  - 在全球 **3,543** 支参赛队伍中位列第 **178** 名（Top **5.02%**），荣获 Kaggle 竞赛铜牌（2026 年 11 月 3 日颁发，由 Kaggle 竞赛负责人 Will Cukierski 签署授予）。
+  <br/>
+  <img src="./assets/kaggle-arc-agi-2-bronze-certificate.png" alt="Kaggle ARC Prize 2026 - ARC-AGI-2 铜牌证书" width="600" />
 
 - 🥉 **[RSNA Knee Abnormality Detection (Kaggle)](https://www.kaggle.com/competitions/rsna-knee-abnormality-detection)** — **Kaggle 铜牌 (Bronze Medal)**（最终排名 **558** / 6,299，前 **8.86%**）
   - 针对多模态 3D 膝关节 MRI 影像中 12 类临床异常病灶的端到端检测；
@@ -83,7 +94,7 @@
 
 #### [HyperARC](https://github.com/Shadowell/HyperARC) · 私有研究
 
-**竞赛项目：** [ARC-AGI-2 (Kaggle)](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2) · [ARC-AGI-3 (Kaggle)](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3) · [ARC Prize 2026](https://arcprize.org/competitions/2026)
+**竞赛项目：** [ARC-AGI-2 (Kaggle)](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2)（🥉 铜牌 · 178 / 3,543）· [ARC-AGI-3 (Kaggle)](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3) · [ARC Prize 2026](https://arcprize.org/competitions/2026)
 
 面向 ARC-AGI 全系列基准套件（ARC-AGI-1/2 程序合成与 ARC-AGI-3 交互式 Agent 实验）的通用自主程序合成与 AGI 推理系统：
 

@@ -9,7 +9,8 @@
   <a href="https://platform.worldquantbrain.com/profile/public/FJ90804"><img src="https://img.shields.io/badge/WorldQuant_Challenge-Gold_Level_🥇-D4AF37?style=flat-square" alt="WorldQuant Challenge Gold Level"/></a>
   <a href="https://platform.worldquantbrain.com/profile/public/FJ90804"><img src="https://img.shields.io/badge/WorldQuant_BRAIN-FJ90804-002D62?style=flat-square" alt="WorldQuant BRAIN"/></a>
   <a href="https://huggingface.co/Shadowell"><img src="https://img.shields.io/badge/HuggingFace-Shadowell-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="HuggingFace"/></a>
-  <a href="https://www.kaggle.com/shadowell888"><img src="https://img.shields.io/badge/Kaggle-shadowell888-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle"/></a>
+  <a href="https://www.kaggle.com/shadowell888"><img src="https://img.shields.io/badge/Kaggle-Competitions_Expert-7B61FF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle Competitions Expert"/></a>
+  <a href="https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2/leaderboard"><img src="https://img.shields.io/badge/ARC--AGI--2-Bronze%20Medal%20%7C%20Top%205.0%25-CD7F32?style=flat-square&logo=kaggle&logoColor=white" alt="ARC Prize 2026 ARC-AGI-2 Bronze Medal"/></a>
   <a href="https://www.kaggle.com/competitions/rsna-knee-abnormality-detection/leaderboard"><img src="https://img.shields.io/badge/RSNA%20Knee-Bronze%20Medal%20%7C%20Top%208.9%25-CD7F32?style=flat-square&logo=kaggle&logoColor=white" alt="RSNA Knee Abnormality Detection Bronze Medal"/></a>
 </p>
 
@@ -48,7 +49,8 @@ Dedicated to building practical, end-to-end quantitative infrastructures that se
 
 <p>
   <img src="https://img.shields.io/badge/WorldQuant_Challenge-Gold_Level_🥇-D4AF37?style=flat-square" alt="WorldQuant Challenge Gold Level"/>
-  <img src="https://img.shields.io/badge/Kaggle_Competitions-1_Bronze_🥉-CD7F32?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle Bronze"/>
+  <a href="https://www.kaggle.com/shadowell888"><img src="https://img.shields.io/badge/Kaggle-Competitions_Expert-7B61FF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle Competitions Expert"/></a>
+  <img src="https://img.shields.io/badge/Kaggle_Competitions-2_Bronze_🥉-CD7F32?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle Bronze"/>
 </p>
 
 - 🥇 **[WorldQuant Challenge®](https://platform.worldquantbrain.com/profile/public/FJ90804)** — **Gold Level** (10,000+ Points)
@@ -57,6 +59,15 @@ Dedicated to building practical, end-to-end quantitative infrastructures that se
   - Authorized and presented by **Nitish Maini**, Chief Strategy Officer of WorldQuant.
   <br/>
   <img src="./assets/worldquant-challenge-gold-level.png" alt="WorldQuant Challenge Gold Level Certificate" width="600" />
+
+- 🟣 **[Kaggle Competitions Expert](https://www.kaggle.com/shadowell888)** (`shadowell888` · **2 Bronze Medals**)
+  - Promoted to **Kaggle Competitions Expert** within 4 months of joining by earning **2 Competition Bronze Medals** across distinct domains (ARC-AGI-2 reasoning & 3D medical imaging).
+
+- 🥉 **[ARC Prize 2026 - ARC-AGI-2 (Kaggle)](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2)** — **Bronze Medal** (Rank **178** / 3,543 · **Top 5.0%**)
+  - Abstract Reasoning Corpus (ARC-AGI-2) benchmark competition under ARC Prize 2026, evaluating general fluid intelligence and program synthesis.
+  - Placed **178th of 3,543 teams** (**Top 5.02%**) and awarded **Competition Bronze Medalist** on November 3, 2026, authorized by **Will Cukierski**, Head of Kaggle Competitions.
+  <br/>
+  <img src="./assets/kaggle-arc-agi-2-bronze-certificate.png" alt="Kaggle ARC Prize 2026 - ARC-AGI-2 Bronze Medalist Certificate" width="600" />
 
 - 🥉 **[RSNA Knee Abnormality Detection (Kaggle)](https://www.kaggle.com/competitions/rsna-knee-abnormality-detection)** — **Bronze Medal** (Rank **558** / 6,299 · **Top 8.9%**)
   - Multi-label multimodal 3D knee MRI abnormality detection across 12 clinical findings.
@@ -83,7 +94,7 @@ A production-grade, governed quantitative research and strategy incubation Agent
 
 #### [HyperARC](https://github.com/Shadowell/HyperARC) · Private Research
 
-**Competitions:** [ARC-AGI-2 (Kaggle)](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2) · [ARC-AGI-3 (Kaggle)](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3) · [ARC Prize 2026](https://arcprize.org/competitions/2026)
+**Competitions:** [ARC-AGI-2 (Kaggle)](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2) (🥉 Bronze Medal · Rank 178 / 3,543) · [ARC-AGI-3 (Kaggle)](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3) · [ARC Prize 2026](https://arcprize.org/competitions/2026)
 
 An autonomous program synthesis and AGI reasoning research system designed for the full ARC-AGI benchmark suite (ARC-AGI-1/2 program synthesis and ARC-AGI-3 interactive-Agent experiments):
 
