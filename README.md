@@ -1,9 +1,4 @@
-<p align="right">
-  <strong>English</strong> |
-  <a href="README_CN.md">简体中文</a>
-</p>
-
-## About Me
+## About Me &nbsp;·&nbsp; <sub><strong>English</strong> | <a href="README_CN.md">简体中文</a></sub>
 
 <p>
   <a href="https://platform.worldquantbrain.com/profile/public/FJ90804"><img src="https://img.shields.io/badge/WorldQuant_Challenge-Gold_Level_🥇-D4AF37?style=flat-square" alt="WorldQuant Challenge Gold Level"/></a>
