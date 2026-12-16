@@ -104,6 +104,7 @@
 
 ### 量化策略与基础设施
 
+- **BitPro** · 私有项目（[访客在线体验](https://bitpro.notenap.com/#visitor=0a11ef31098804c281b6c490508480df85a071ce321a7aa49043d7688b5a22c9)）— 量化数据平台与原生策略进化引擎，统一行情同步、同构回测、模拟与实盘执行及原生源码进化验证流程。
 - **[Alpha](https://github.com/Shadowell/Alpha)** — 开源自演进 A 股选股系统，结合 Kronos K 线预测模型、Hermes Agent 循环与多阶段漏斗筛选流程。
 - **[StockPro](https://github.com/Shadowell/StockPro)** — 实时 A 股研究与监控平台，涵盖实时行情接入、AI 股票评估、因子研究、策略研发与模拟交易。
 - **[QuantBase](https://github.com/Shadowell/QuantBase)** — 开源量化研究工作台，专注于真实市场数据分析、稳健的回测引擎、模拟交易验证、信号审计与风控优先策略开发。

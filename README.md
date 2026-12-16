@@ -104,6 +104,7 @@ An autonomous program synthesis and AGI reasoning research system designed for t
 
 ### Quantitative Research & Infrastructure
 
+- **BitPro** · Private Project ([Live Demo](https://bitpro.notenap.com/#visitor=0a11ef31098804c281b6c490508480df85a071ce321a7aa49043d7688b5a22c9)) — Quantitative data platform and native strategy evolution engine unifying market-data ingestion, isomorphic backtesting, paper/live execution, and validation workflows.
 - **[Alpha](https://github.com/Shadowell/Alpha)** — Self-evolving A-share stock selection system combining Kronos K-line forecasting models, Hermes Agent loops, and a three-pool funnel workflow.
 - **[StockPro](https://github.com/Shadowell/StockPro)** — Real-time A-share research and monitoring platform covering real-time market data, AI stock evaluation, factor research, strategy development, and simulation trading.
 - **[QuantBase](https://github.com/Shadowell/QuantBase)** — Open-source quantitative research workbench focused on real market data, backtesting, paper trading, signal audit, and risk-first strategy development.
