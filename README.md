@@ -1,17 +1,12 @@
 ## About Me &nbsp;·&nbsp; <sub><strong>English</strong> | <a href="README_CN.md">简体中文</a></sub>
 
 <p>
-  <a href="https://platform.worldquantbrain.com/profile/public/FJ90804"><img src="https://img.shields.io/badge/WorldQuant_Challenge-Gold_Level_🥇-D4AF37?style=flat-square" alt="WorldQuant Challenge Gold Level"/></a>
   <a href="https://platform.worldquantbrain.com/profile/public/FJ90804"><img src="https://img.shields.io/badge/WorldQuant_BRAIN-FJ90804-002D62?style=flat-square" alt="WorldQuant BRAIN"/></a>
   <a href="https://huggingface.co/Shadowell"><img src="https://img.shields.io/badge/HuggingFace-Shadowell-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="HuggingFace"/></a>
   <a href="https://www.kaggle.com/shadowell888"><img src="https://img.shields.io/badge/Kaggle-Competitions_Expert-7B61FF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle Competitions Expert"/></a>
-  <a href="https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2/leaderboard"><img src="https://img.shields.io/badge/ARC--AGI--2-Bronze%20Medal%20%7C%20Top%205.0%25-CD7F32?style=flat-square&logo=kaggle&logoColor=white" alt="ARC Prize 2026 ARC-AGI-2 Bronze Medal"/></a>
-  <a href="https://www.kaggle.com/competitions/rsna-knee-abnormality-detection/leaderboard"><img src="https://img.shields.io/badge/RSNA%20Knee-Bronze%20Medal%20%7C%20Top%208.9%25-CD7F32?style=flat-square&logo=kaggle&logoColor=white" alt="RSNA Knee Abnormality Detection Bronze Medal"/></a>
 </p>
 
-I am a **Big Data Engineer** specializing in quantitative research infrastructure, data pipelines, and AI-driven trading systems.
-
-Dedicated to building practical, end-to-end quantitative infrastructures that seamlessly integrate the entire research and trading lifecycle.
+I am a **Big Data Engineer** specializing in end-to-end quantitative research infrastructure, data pipelines, and AI-driven trading systems.
 
 > **Ultimate Vision**: Powered by Autonomous Reasoning & Control (ARC) principles, my ultimate goal is to engineer self-evolving, autonomous agent systems capable of independent exploration, continuous strategy discovery, and adaptive execution within highly complex financial environments.
 
@@ -33,48 +28,35 @@ Dedicated to building practical, end-to-end quantitative infrastructures that se
   <img src="https://img.shields.io/badge/Scala-DC322F?style=flat-square&logo=scala&logoColor=white" alt="Scala"/>
 </p>
 
-- **Real-Time Streaming**: `Apache Flink` · `Kafka` · `Tick/Bar Streaming` · `Flink SQL` · `Large-State Checkpoint Tuning`
-- **PB-Scale DWH & Batch Processing**: `Apache Spark` · `Hive` · `Hadoop` · `ODS ➔ DWD ➔ DWS Layered DWH`
-- **Workflow Scheduling & Governance**: `Airflow` · `In-House Distributed Scheduler` · `1,000+ Job DAG Governance` · `SLA Monitoring & Recovery`
-- **Storage, Analytics & Execution**: `ClickHouse` · `HBase` · `PostgreSQL` · `MySQL` · `Execution Gateways` · `Risk Controls`
+- **Real-Time Streaming**: Tick/Bar streaming · Flink SQL · Large-state checkpoint tuning
+- **PB-Scale Data Warehousing**: `ODS ➔ DWD ➔ DWS` layered batch modeling
+- **Workflow Governance**: In-house distributed scheduler · 1,000+ job DAG governance · SLA monitoring & auto-recovery
+- **Trading Execution**: Execution gateways · Real-time risk controls
 
 ---
 
 ## 🏆 Achievements
 
-<p>
-  <img src="https://img.shields.io/badge/WorldQuant_Challenge-Gold_Level_🥇-D4AF37?style=flat-square" alt="WorldQuant Challenge Gold Level"/>
-  <a href="https://www.kaggle.com/shadowell888"><img src="https://img.shields.io/badge/Kaggle-Competitions_Expert-7B61FF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle Competitions Expert"/></a>
-  <img src="https://img.shields.io/badge/Kaggle_Competitions-2_Bronze_🥉-CD7F32?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle Bronze"/>
-</p>
-
 - 🥇 **[WorldQuant Challenge®](https://platform.worldquantbrain.com/profile/public/FJ90804)** — **Gold Level** (10,000+ Points)
-  - Successfully accumulated **10,000+ points** by engineering high-Sharpe, market-neutral, and low-correlation quantitative alpha models on WorldQuant BRAIN.
-  - Earned official qualification and invitation for the **Research Consultant** role.
-  - Authorized and presented by **Nitish Maini**, Chief Strategy Officer of WorldQuant.
+  - Engineered high-Sharpe, market-neutral, low-correlation quantitative alpha models on WorldQuant BRAIN, earning **Research Consultant** qualification.
   <br/>
   <img src="./assets/worldquant-challenge-gold-level.png" alt="WorldQuant Challenge Gold Level Certificate" width="600" />
 
-- 🟣 **[Kaggle Competitions Expert](https://www.kaggle.com/shadowell888)** (`shadowell888` · **2 Bronze Medals**)
-  - Promoted to **Kaggle Competitions Expert** within 4 months of joining by earning **2 Competition Bronze Medals** across distinct domains (ARC-AGI-2 reasoning & 3D medical imaging).
+- 🟣 **[Kaggle Competitions Expert](https://www.kaggle.com/shadowell888)** (`shadowell888`) — Promoted within 4 months of joining with **2 Competition Bronze Medals** across distinct domains.
 
 - 🥉 **[ARC Prize 2026 - ARC-AGI-2 (Kaggle)](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2)** — **Bronze Medal** (Rank **178** / 3,543 · **Top 5.0%**)
-  - Abstract Reasoning Corpus (ARC-AGI-2) benchmark competition under ARC Prize 2026, evaluating general fluid intelligence and program synthesis.
-  - Placed **178th of 3,543 teams** (**Top 5.02%**) and awarded **Competition Bronze Medalist** on November 3, 2026, authorized by **Will Cukierski**, Head of Kaggle Competitions.
+  - Abstract reasoning and program synthesis benchmark evaluating general fluid intelligence on unseen grid-transformation tasks.
   <br/>
   <img src="./assets/kaggle-arc-agi-2-bronze-certificate.png" alt="Kaggle ARC Prize 2026 - ARC-AGI-2 Bronze Medalist Certificate" width="600" />
 
 - 🥉 **[RSNA Knee Abnormality Detection (Kaggle)](https://www.kaggle.com/competitions/rsna-knee-abnormality-detection)** — **Bronze Medal** (Rank **558** / 6,299 · **Top 8.9%**)
-  - Multi-label multimodal 3D knee MRI abnormality detection across 12 clinical findings.
-  - Achieved a **+248 rank leap** on the private leaderboard (from 806th Public to 558th Private) through robust multi-instance learning (MIL) and calibrated model ensembling.
+  - Multi-label multimodal 3D knee MRI detection across 12 clinical findings; achieved a **+248 private leaderboard leap** (806th Public → 558th Private) via multi-instance learning (MIL) and calibrated ensembling.
   <br/>
   <img src="./assets/kaggle-rsna-bronze-certificate.png" alt="Kaggle RSNA Knee Abnormality Detection Bronze Medalist Certificate" width="600" />
 
 ---
 
 ## What I'm Building & Exploring
-
-I am actively building and exploring practical systems around autonomous reasoning, quantitative strategy discovery, and real-world product engineering:
 
 ### Autonomous Agents & Program Synthesis
 
@@ -89,9 +71,9 @@ A production-grade, governed quantitative research and strategy incubation Agent
 
 #### [HyperARC](https://github.com/Shadowell/HyperARC) · Private Research
 
-**Competitions:** [ARC-AGI-2 (Kaggle)](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2) (🥉 Bronze Medal · Rank 178 / 3,543) · [ARC-AGI-3 (Kaggle)](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3) · [ARC Prize 2026](https://arcprize.org/competitions/2026)
+**Competitions:** [ARC-AGI-2 (Kaggle)](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2) · [ARC-AGI-3 (Kaggle)](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3) · [ARC Prize 2026](https://arcprize.org/competitions/2026)
 
-An autonomous program synthesis and AGI reasoning research system designed for the full ARC-AGI benchmark suite (ARC-AGI-1/2 program synthesis and ARC-AGI-3 interactive-Agent experiments):
+Autonomous program synthesis and interactive-agent research system for the ARC-AGI benchmark suite (ARC-AGI-1/2/3):
 
 - **Grid-Transformation DSL & MCTS Solver**: 2D spatial primitives (`rotate_90`, `flip_horizontal`, `replace_color`, `crop_bounding_box`) combined with multi-threaded AST search (`HyperARCParallelMCTSEngine`).
 - **Exact-Match Validation**: Self-healing harness scaffolding (`HyperARCHarness`) enforcing 100% pixel-exact matching on training grid examples before predicting unseen test grids.
@@ -99,7 +81,7 @@ An autonomous program synthesis and AGI reasoning research system designed for t
 
 ### Quantitative Research & Infrastructure
 
-- **BitPro** · Private Project ([Live Demo](https://bitpro.notenap.com/#visitor=0a11ef31098804c281b6c490508480df85a071ce321a7aa49043d7688b5a22c9)) — Quantitative data platform and native strategy evolution engine unifying market-data ingestion, isomorphic backtesting, paper/live execution, and validation workflows.
+- **BitPro** · Private Project ([Live Visitor Link](https://bitpro.notenap.com/#visitor=0a11ef31098804c281b6c490508480df85a071ce321a7aa49043d7688b5a22c9)) — Quantitative data platform and native strategy evolution engine unifying market-data ingestion, isomorphic backtesting, paper/live execution, and validation workflows.
 - **[Alpha](https://github.com/Shadowell/Alpha)** — Self-evolving A-share stock selection system combining Kronos K-line forecasting models, Hermes Agent loops, and a three-pool funnel workflow.
-- **[StockPro](https://github.com/Shadowell/StockPro)** — Real-time A-share research and monitoring platform covering real-time market data, AI stock evaluation, factor research, strategy development, and simulation trading.
+- **[StockPro](https://github.com/Shadowell/StockPro)** — A-share research and monitoring platform covering real-time market data, AI stock evaluation, factor research, strategy development, and simulation trading.
 - **[QuantBase](https://github.com/Shadowell/QuantBase)** — Open-source quantitative research workbench focused on real market data, backtesting, paper trading, signal audit, and risk-first strategy development.
