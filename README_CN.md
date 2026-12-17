@@ -16,10 +16,10 @@
 
 | 领域 | 技术栈与工程实践 |
 | :--- | :--- |
-| **实时流处理** | `Apache Flink` · `Apache Kafka` — Tick/Bar 实时流处理、Flink SQL、大状态 Checkpoint 调优 |
-| **PB 级离线数仓** | `Apache Spark` · `Apache Hive` · `Apache Hadoop` — `ODS ➔ DWD ➔ DWS` 分层建模与批处理 |
-| **任务调度与治理** | `Apache Airflow` · 自研分布式调度系统 — 千级任务 DAG 依赖治理、SLA 保障与自动补算/重跑 |
-| **存储与开发语言** | `ClickHouse` · `Apache HBase` · `PostgreSQL` · `MySQL` · `Python` · `Java` · `Scala` |
+| **实时流处理** | <img src="https://img.shields.io/badge/Apache%20Flink-E6526F?style=flat-square&logo=apacheflink&logoColor=white" alt="Apache Flink"/> <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Apache Kafka"/><br/>Tick/Bar 实时流处理 · Flink SQL · 大状态 Checkpoint 调优 |
+| **PB 级离线数仓** | <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="Apache Spark"/> <img src="https://img.shields.io/badge/Apache%20Hive-FDEE21?style=flat-square&logo=apachehive&logoColor=black" alt="Apache Hive"/> <img src="https://img.shields.io/badge/Apache%20Hadoop-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black" alt="Apache Hadoop"/><br/>`ODS ➔ DWD ➔ DWS` 分层建模与批处理 |
+| **任务调度与治理** | <img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Apache Airflow"/><br/>自研分布式调度系统 · 千级任务 DAG 依赖治理 · SLA 保障与自动补算/重跑 |
+| **存储与开发语言** | <img src="https://img.shields.io/badge/ClickHouse-FFCC00?style=flat-square&logo=clickhouse&logoColor=black" alt="ClickHouse"/> <img src="https://img.shields.io/badge/Apache%20HBase-900000?style=flat-square&logo=apache&logoColor=white" alt="Apache HBase"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/> <img src="https://img.shields.io/badge/Scala-DC322F?style=flat-square&logo=scala&logoColor=white" alt="Scala"/> |
 
 ---
 

@@ -16,10 +16,10 @@
 
 | Domain | Stack & Engineering Practice |
 | :--- | :--- |
-| **Real-Time Streaming** | `Apache Flink` · `Apache Kafka` — Tick/Bar streaming, Flink SQL, large-state checkpoint tuning |
-| **PB-Scale Data Warehousing** | `Apache Spark` · `Apache Hive` · `Apache Hadoop` — `ODS ➔ DWD ➔ DWS` layered batch modeling |
-| **Workflow Governance** | `Apache Airflow` · In-house distributed scheduler — 1,000+ job DAG governance, SLA monitoring & auto-recovery |
-| **Storage & Languages** | `ClickHouse` · `Apache HBase` · `PostgreSQL` · `MySQL` · `Python` · `Java` · `Scala` |
+| **Real-Time Streaming** | <img src="https://img.shields.io/badge/Apache%20Flink-E6526F?style=flat-square&logo=apacheflink&logoColor=white" alt="Apache Flink"/> <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Apache Kafka"/><br/>Tick/Bar streaming · Flink SQL · Large-state checkpoint tuning |
+| **PB-Scale DWH** | <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="Apache Spark"/> <img src="https://img.shields.io/badge/Apache%20Hive-FDEE21?style=flat-square&logo=apachehive&logoColor=black" alt="Apache Hive"/> <img src="https://img.shields.io/badge/Apache%20Hadoop-66CCFF?style=flat-square&logo=apachehadoop&logoColor=black" alt="Apache Hadoop"/><br/>`ODS ➔ DWD ➔ DWS` layered batch modeling |
+| **Workflow Governance** | <img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Apache Airflow"/><br/>In-house distributed scheduler · 1,000+ job DAG governance · SLA monitoring & auto-recovery |
+| **Storage & Languages** | <img src="https://img.shields.io/badge/ClickHouse-FFCC00?style=flat-square&logo=clickhouse&logoColor=black" alt="ClickHouse"/> <img src="https://img.shields.io/badge/Apache%20HBase-900000?style=flat-square&logo=apache&logoColor=white" alt="Apache HBase"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/> <img src="https://img.shields.io/badge/Scala-DC322F?style=flat-square&logo=scala&logoColor=white" alt="Scala"/> |
 
 ---
 
