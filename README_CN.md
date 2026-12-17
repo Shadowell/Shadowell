@@ -1,4 +1,4 @@
-## 关于我 &nbsp;·&nbsp; <sub><a href="README.md">English</a> | <strong>简体中文</strong></sub>
+## 关于我 · [English](README.md) | 简体中文
 
 <p>
   <a href="https://platform.worldquantbrain.com/profile/public/FJ90804"><img src="https://img.shields.io/badge/WorldQuant_BRAIN-FJ90804-002D62?style=flat-square" alt="WorldQuant BRAIN"/></a>
