@@ -25,13 +25,6 @@
 
 ## Quantitative Research & Trading
 
-### Honor
-- 🥇 **[WorldQuant Challenge®](https://platform.worldquantbrain.com/profile/public/FJ90804)** — **Gold Level** (10,000+ Points): Engineered high-Sharpe, market-neutral, low-correlation quantitative alpha models on WorldQuant BRAIN, earning **Research Consultant** qualification.
-
-<img src="./assets/worldquant-challenge-gold-level.png" alt="WorldQuant Challenge Gold Level Certificate" width="520" />
-
-### Systems & Projects
-
 - **BitPro** · Private Project ([Live Visitor Link](https://bitpro.notenap.com/#visitor=0a11ef31098804c281b6c490508480df85a071ce321a7aa49043d7688b5a22c9))
   - Quantitative data platform and native strategy evolution engine unifying market-data ingestion, isomorphic backtesting, execution gateways, real-time risk controls, and paper/live validation.
 

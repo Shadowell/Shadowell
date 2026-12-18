@@ -25,13 +25,6 @@
 
 ## 量化研究与交易系统
 
-### 荣誉
-- 🥇 **[WorldQuant Challenge®](https://platform.worldquantbrain.com/profile/public/FJ90804)** — **金牌荣誉 (Gold Level)**（10,000+ 积分）：在 WorldQuant BRAIN 持续构建高夏普、低相关性的市场中性量化 Alpha 因子，获得 **Research Consultant（研究顾问）** 签约资格。
-
-<img src="./assets/worldquant-challenge-gold-level.png" alt="WorldQuant Challenge 金牌证书" width="520" />
-
-### 核心系统与项目
-
 - **BitPro** · 私有项目（[在线访客链接](https://bitpro.notenap.com/#visitor=0a11ef31098804c281b6c490508480df85a071ce321a7aa49043d7688b5a22c9)）
   - 量化数据平台与原生策略进化引擎，统一行情同步、同构回测、执行网关、实时风控以及模拟/实盘验证流程。
 
